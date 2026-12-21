@@ -1,6 +1,6 @@
 import { Page, Locator } from '@playwright/test';
 
-export class UploadPage {
+export class FileUploadPage {
   readonly page: Page;
   readonly fileInput: Locator;
   readonly uploadButton: Locator;

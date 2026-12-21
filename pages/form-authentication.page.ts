@@ -1,6 +1,6 @@
 import { Page, Locator } from '@playwright/test';
 
-export class LoginPage {
+export class FormAuthenticationPage {
   readonly page: Page;
   readonly username: Locator;
   readonly password: Locator;
