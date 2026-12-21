@@ -7,7 +7,7 @@ export class DropdownPage {
 
   constructor(page: Page) {
     this.page = page;
-    this.dropdown = page.getByRole('combobox');   // TC04: <select> chọn 1 giá trị
+    this.dropdown = page.getByRole('combobox');   // TC04: single-select <select>
     this.fruits = page.getByRole('listbox');      // TC05: <select multiple>
   }
 
@@ -15,7 +15,7 @@ export class DropdownPage {
     await this.page.goto('/dropdown');
   }
 
-  // Trang jsbin bị Cloudflare chặn bot nên dựng lại đúng đoạn HTML của trang đó
+  // jsbin is blocked by Cloudflare bot protection, so the same HTML is rebuilt locally
   async gotoMultiple() {
     await this.page.setContent(`
       <select multiple id="fruits">

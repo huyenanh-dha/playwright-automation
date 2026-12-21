@@ -8,7 +8,7 @@ export class FileUploadPage {
 
   constructor(page: Page) {
     this.page = page;
-    // Ô chọn file không có label riêng; trang có thêm 1 input ẩn của dropzone nên lấy ô đầu tiên
+    // The file input has no label of its own, and the page has a second hidden dropzone input, so take the first one
     this.fileInput = page.locator('input[type="file"]').first();
     this.uploadButton = page.getByRole('button', { name: 'Upload' });
     this.uploadedHeading = page.getByRole('heading', { name: 'File Uploaded!' });

@@ -13,7 +13,7 @@ test('TC04: Dropdown - Select single option', async ({ dropdownPage }) => {
 
 test('TC05: Dropdown - Select multiple options', async ({ dropdownPage }) => {
   // Step 1: Open browser and navigate to https://output.jsbin.com/osebed/2
-  //         (dựng lại HTML vì trang jsbin bị Cloudflare chặn bot)
+  //         (HTML is rebuilt locally because jsbin is blocked by Cloudflare bot protection)
   await dropdownPage.gotoMultiple();
 
   // Step 2: Select "apple" and "banana" from #fruits

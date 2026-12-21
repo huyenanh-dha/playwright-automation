@@ -4,8 +4,8 @@ test('TC07: Upload a file', async ({ fileUploadPage }) => {
   // Step 1: Open browser and navigate to /upload
   await fileUploadPage.goto();
 
-  // Step 2: Attach the file testData/uploadFile.txt to the file input
-  await fileUploadPage.fileInput.setInputFiles('testData/uploadFile.txt');
+  // Step 2: Attach the file test-data/uploadFile.txt to the file input
+  await fileUploadPage.fileInput.setInputFiles('test-data/uploadFile.txt');
 
   // Step 3: Click on Upload button
   await fileUploadPage.uploadButton.click();
