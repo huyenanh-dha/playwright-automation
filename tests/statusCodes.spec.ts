@@ -8,7 +8,7 @@ test('TC06: Hyperlink - Status codes navigation', async ({ statusCodesPage }) =>
   await statusCodesPage.clickCode(200);
 
   // Step 3: Verify "200 status code" page appears
-  await expect(statusCodesPage.content).toContainText('This page returned a 200 status code');
+  await expect(statusCodesPage.statusMessage(200)).toBeVisible();
 
   // Step 4: Click on "here"
   await statusCodesPage.hereLink.click();
@@ -17,7 +17,7 @@ test('TC06: Hyperlink - Status codes navigation', async ({ statusCodesPage }) =>
   await statusCodesPage.clickCode(301);
 
   // Step 6: Verify "301 status code" page appears
-  await expect(statusCodesPage.content).toContainText('This page returned a 301 status code');
+  await expect(statusCodesPage.statusMessage(301)).toBeVisible();
 
   // Step 7: Click on "here"
   await statusCodesPage.hereLink.click();
@@ -26,7 +26,7 @@ test('TC06: Hyperlink - Status codes navigation', async ({ statusCodesPage }) =>
   await statusCodesPage.clickCode(404);
 
   // Step 9: Verify "404 status code" page appears
-  await expect(statusCodesPage.content).toContainText('This page returned a 404 status code');
+  await expect(statusCodesPage.statusMessage(404)).toBeVisible();
 
   // Step 10: Click on "here"
   await statusCodesPage.hereLink.click();
@@ -35,7 +35,7 @@ test('TC06: Hyperlink - Status codes navigation', async ({ statusCodesPage }) =>
   await statusCodesPage.clickCode(500);
 
   // Step 12: Verify "500 status code" page appears
-  await expect(statusCodesPage.content).toContainText('This page returned a 500 status code');
+  await expect(statusCodesPage.statusMessage(500)).toBeVisible();
 
   // Step 13: Click on "here"
   await statusCodesPage.hereLink.click();

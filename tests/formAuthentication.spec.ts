@@ -15,7 +15,7 @@ test('TC01: Form Authentication - Login successful with valid credentials', asyn
 
   // Step 5: Verify home page appears with message "You logged into a secure area!"
   await expect(page).toHaveURL(/\/secure/);
-  await expect(formAuthenticationPage.flash).toContainText('You logged into a secure area!');
+  await expect(formAuthenticationPage.successMessage).toBeVisible();
 });
 
 test('TC02: Form Authentication - Login fail with invalid credentials', async ({ formAuthenticationPage, page }) => {
@@ -33,5 +33,5 @@ test('TC02: Form Authentication - Login fail with invalid credentials', async ({
 
   // Step 5: Verify error flash message appears
   await expect(page).toHaveURL(/\/login/);
-  await expect(formAuthenticationPage.flash).toContainText('Your username is invalid!');
+  await expect(formAuthenticationPage.invalidUsernameMessage).toBeVisible();
 });

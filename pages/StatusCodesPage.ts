@@ -2,12 +2,10 @@ import { Page, Locator } from '@playwright/test';
 
 export class StatusCodesPage {
   readonly page: Page;
-  readonly content: Locator;
   readonly hereLink: Locator;
 
   constructor(page: Page) {
     this.page = page;
-    this.content = page.locator('#content');
     this.hereLink = page.getByRole('link', { name: 'here' });
   }
 
@@ -17,5 +15,9 @@ export class StatusCodesPage {
 
   async clickCode(code: number) {
     await this.page.getByRole('link', { name: String(code), exact: true }).click();
+  }
+
+  statusMessage(code: number): Locator {
+    return this.page.getByText(`This page returned a ${code} status code`);
   }
 }

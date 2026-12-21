@@ -11,5 +11,6 @@ test('TC07: Upload a file', async ({ fileUploadPage }) => {
   await fileUploadPage.uploadButton.click();
 
   // Step 4: Verify uploaded files list contains "uploadFile.txt"
-  await expect(fileUploadPage.uploadedFiles).toContainText('uploadFile.txt');
+  await expect(fileUploadPage.uploadedHeading).toBeVisible();
+  await expect(fileUploadPage.uploadedFile('uploadFile.txt')).toBeVisible();
 });

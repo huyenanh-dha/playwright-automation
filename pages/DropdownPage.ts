@@ -7,8 +7,8 @@ export class DropdownPage {
 
   constructor(page: Page) {
     this.page = page;
-    this.dropdown = page.locator('#dropdown');   // TC04
-    this.fruits = page.locator('#fruits');       // TC05
+    this.dropdown = page.getByRole('combobox');   // TC04: <select> chọn 1 giá trị
+    this.fruits = page.getByRole('listbox');      // TC05: <select multiple>
   }
 
   async goto() {

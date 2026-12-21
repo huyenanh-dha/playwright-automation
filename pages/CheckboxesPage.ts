@@ -7,8 +7,8 @@ export class CheckboxesPage {
 
   constructor(page: Page) {
     this.page = page;
-    this.checkbox1 = page.locator('#checkboxes input').nth(0);
-    this.checkbox2 = page.locator('#checkboxes input').nth(1);
+    this.checkbox1 = page.getByRole('checkbox').nth(0);
+    this.checkbox2 = page.getByRole('checkbox').nth(1);
   }
 
   async goto() {

@@ -5,14 +5,16 @@ export class FormAuthenticationPage {
   readonly username: Locator;
   readonly password: Locator;
   readonly loginButton: Locator;
-  readonly flash: Locator;
+  readonly successMessage: Locator;
+  readonly invalidUsernameMessage: Locator;
 
   constructor(page: Page) {
     this.page = page;
-    this.username = page.locator('#username');
-    this.password = page.locator('#password');
+    this.username = page.getByLabel('Username');
+    this.password = page.getByLabel('Password');
     this.loginButton = page.getByRole('button', { name: 'Login' });
-    this.flash = page.locator('#flash');
+    this.successMessage = page.getByText('You logged into a secure area!');
+    this.invalidUsernameMessage = page.getByText('Your username is invalid!');
   }
 
   async goto() {
