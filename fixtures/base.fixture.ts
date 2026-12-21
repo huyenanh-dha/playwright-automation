@@ -1,9 +1,9 @@
 import { test as base } from '@playwright/test';
-import { LoginPage } from '../pages/LoginPage';
-import { CheckboxesPage } from '../pages/CheckboxesPage';
-import { DropdownPage } from '../pages/DropdownPage';
-import { StatusCodesPage } from '../pages/StatusCodesPage';
-import { UploadPage } from '../pages/UploadPage';
+import { LoginPage } from '../pages/login.page';
+import { CheckboxesPage } from '../pages/checkboxes.page';
+import { DropdownPage } from '../pages/dropdown.page';
+import { StatusCodesPage } from '../pages/status-codes.page';
+import { UploadPage } from '../pages/file-upload.page';
 
 type MyFixtures = {
   loginPage: LoginPage;
